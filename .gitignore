@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+!.env.example
+.venv/
+.venv-*/
+.streamlit/secrets.toml
+
+# Raw Kaggle datasets
+/train_transaction.csv
+/test_transaction.csv
+/train_identity.csv
+/test_identity.csv
+/Train_1_transaction.csv
+/data/train_transaction.csv
+/data/test_transaction.csv
+/data/train_identity.csv
+/data/test_identity.csv
+/data/train_1_identity.csv
+/data/Train_1_transaction.csv
+/data/clean_transaction.csv
+
+# Deployment artifacts are intentionally trackable
+!/xgboost_fraud_model.pkl
+!/preprocessor.pkl
+!/reference_data.csv
